@@ -5,7 +5,7 @@ setup(
     packages=find_packages(exclude=['test*']),
     licence='MIT',
     description='EDSA example python package',
-    long_description=open('READ.md').read(),
+    long_description=open('README.md').read(),
     install_requires=['numpy'],
     url='https://github.com/Joshua-A-tech/mypackage',
     author='Joshua Muoringole',
